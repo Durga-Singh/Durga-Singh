@@ -26,9 +26,9 @@ I work with **Python** and **JavaScript** for automation, with **SQL, PHP, and M
 
 **JavaScript · Web Audio · Canvas · Python · Cloudflare Workers**
 
-A focus radio with 24 original instrumentals and eight illustrated scenes across India and Japan. Mix rain into a Mumbai evening, follow the score as the track plays, or record your own melody and export it as MIDI.
+A focus radio with 18 original instrumentals and six illustrated scenes across Japan. Mix rain into a Tokyo evening, follow the score as the track plays, or record your own melody and export it as MIDI.
 
-[**Listen to Drift**](https://drift-radio-studio.gleamingbee3.chatgpt.site/) · [Try the studio](https://drift-radio-studio.gleamingbee3.chatgpt.site/?scene=mumbai&track=12&studio=1) · [Explore the soundtrack](https://drift-radio-studio.gleamingbee3.chatgpt.site/inside.html#catalogue)
+[**Listen to Drift**](https://drift-radio-studio.gleamingbee3.chatgpt.site/) · [Try the studio](https://drift-radio-studio.gleamingbee3.chatgpt.site/?scene=tokyo&track=0&studio=1) · [Explore the soundtrack](https://drift-radio-studio.gleamingbee3.chatgpt.site/inside.html#catalogue)
 
 ### [Frame — Screen Recorder (In Progress)](https://github.com/Durga-Singh/frame-screen-recorder)
 **JavaScript · HTML · Chrome Extension (Manifest V3)**
